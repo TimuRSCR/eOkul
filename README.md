@@ -1,4 +1,6 @@
-<img width="1499" height="1098" alt="e-Okul ve Vesikalık Toplu Fotoğraf Düzenleyici" src="https://github.com/user-attachments/assets/39e342cd-f3f6-47c3-bf82-0655d0016a7c" />
+| Aydınlık Mod | Karanlık Mod |
+| :---: | :---: |
+| <img alt="Aydınlık Mod Önizleme" src="https://github.com/user-attachments/assets/39e342cd-f3f6-47c3-bf82-0655d0016a7c" /> | <img alt="Karanlık Mod Önizleme" src="docs/preview-dark.png" /> |
 
 # e-Okul ve Vesikalık Toplu Fotoğraf Düzenleyici
 
