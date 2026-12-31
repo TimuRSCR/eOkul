@@ -88,6 +88,18 @@ Proje sıfır bağımlılıklı otomatik doğrulama ve birim testleri içerir:
 
 ---
 
+## Sık Sorulan Sorular (SSS)
+
+- **Fotoğraflar internete veya herhangi bir sunucuya yükleniyor mu?**  
+  Hayır. Tüm kırpma, döndürme, boyutlandırma ve ZIP paketleme işlemleri yalnızca kendi tarayıcınızda (yerel cihazda) yapılır; hiçbir veri dışarıya gönderilmez (KVKK uyumlu).
+- **Okul ağında (MEB / FATİH) sayfa açılmazsa nasıl kullanabilirim?**  
+  Okul ağı github.io adresini engelliyorsa [index.html](index.html) dosyasını bir kez bilgisayarınıza indirip doğrudan tarayıcıda açabilirsiniz. Uygulama **%100 çevrimdışı** (internetsiz) çalışır.
+- **Hangi tarayıcılar destekleniyor?**  
+  Güncel Chrome, Edge, Firefox ve Safari sürümlerinde sorunsuz çalışır. Klasör seçimi (showDirectoryPicker) için Chrome veya Edge önerilir.
+- **Aynı anda kaç fotoğraf işlenebilir?**  
+  Tek paylaşımlı <canvas> havuzu ve sıralı render kuyruğu sayesinde yüzlerce öğrenci fotoğrafı (ör. tüm okul veya birden fazla sınıf klasörü) tarayıcıyı dondurmadan toplu olarak işlenip ZIP haline getirilebilir.
+
+---
 ## Lisans ve Telif Hakları
 
 **Copyright &copy; 2026 Timur SEÇER ([GitHub: @TimuRSCR](https://github.com/TimuRSCR))**
